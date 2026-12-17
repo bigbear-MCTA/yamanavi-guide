@@ -1,5 +1,5 @@
-const VERSION='1.1.0'
-const files=['./','./index.html','./style.css','./app.js','./core.js','./guide.js','./db.js','./gps.js','./chart.js','./model.js','./match.js','./offline.js','./manifest.webmanifest','./icon-192.png','./icon-512.png']
+const VERSION='1.1.1'
+const files=['./','./index.html','./style.css','./app.js','./core.js','./guide.js','./db.js','./gps.js','./chart.js','./model.js','./match.js','./offline.js','./manifest.webmanifest','./trailtime-192.png','./trailtime-512.png','./trailtime-maskable-512.png']
 const prefix='yn-'+self.registration.scope+'-',name=prefix+VERSION
 async function fill(c,needed){
  const check=await fetch('./sw.js',{cache:'no-store'})

@@ -1,6 +1,6 @@
 {
-  "name": "YamaNavi Guide",
-  "short_name": "YamaNavi",
+  "name": "TrailTime",
+  "short_name": "TrailTime",
   "lang": "ja",
   "start_url": "./",
   "scope": "./",
@@ -9,16 +9,22 @@
   "theme_color": "#103f37",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "./trailtime-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "./icon-512.png",
+      "src": "./trailtime-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./trailtime-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

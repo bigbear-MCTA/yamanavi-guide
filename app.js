@@ -141,7 +141,7 @@ function settings(){
  ${btn('speeds','保存')} ${btn('reset','初期値に戻す')}</section>
  <section><h2>バックアップと復元</h2><p>位置や履歴を含む全データです。非公開で保管してください。復元は全件置換です。</p>
  ${btn('backup','JSONを保存')+file('restore','JSONを選んで復元')}</section>
- <section><h2>オフライン ・ Ver.1.1</h2>初回準備と更新はオンラインで行ってください。サイトデータの削除で履歴やキャッシュが失われます。
+ <section><h2>オフライン ・ Ver.1.1.1</h2>初回準備と更新はオンラインで行ってください。サイトデータの削除で履歴やキャッシュが失われます。
  ${btn('offline','準備状況を再確認','primary')}</section>`
 }
 function render(){
@@ -222,7 +222,7 @@ async function action(id,el){
  if(id==='backup'){
   const a=document.createElement('a')
   a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}))
-  a.download='YamaNavi-private-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);return
+  a.download='TrailTime-private-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);return
  }
  if(id==='cancel'){selection=null;options=[];render();return}
  if(id.startsWith('option')){choosePosition([options[n]]);return}
